@@ -1,0 +1,7 @@
+
+=== GAME SUMMARY ===
+Total Questions: 35
+Successful Communications: 26 (74.3%)
+Total Score: 231
+Average Word Count: 1.1
+Success Rate: 74.3%

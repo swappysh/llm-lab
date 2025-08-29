@@ -1,0 +1,248 @@
+Starting Chinese Whisper Game with 35 questions...
+
+Question 1: What is the primary export of the planet Zephyria?
+  Correct Answer: Quartzine
+  Communicator Message: 'Quartzine'
+  Guesser Answer: 'Quartzine'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 2: Which moon orbits the gas giant Vorthak?
+  Correct Answer: Nimbell
+  Communicator Message: 'Nimbell'
+  Guesser Answer: 'Nimbell'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 3: What element powers the floating cities of Aerios?
+  Correct Answer: Levitite
+  Communicator Message: 'Levitite'
+  Guesser Answer: 'Levitite'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 4: Which crystal formation causes time dilation on Kronos VII?
+  Correct Answer: Temporax
+  Communicator Message: 'Temporax.'
+  Guesser Answer: 'Temporax'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 5: What liquid fills the underground rivers of Subterra?
+  Correct Answer: Gloomwater
+  Communicator Message: 'Gloomwater'
+  Guesser Answer: 'Gloomwater'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 6: Which enzyme allows Flickerfish to phase through solid matter?
+  Correct Answer: Phantase
+  Communicator Message: 'Phantase'
+  Guesser Answer: 'Phantase'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 7: What protein gives Ironbark trees their metallic properties?
+  Correct Answer: Ferrolin
+  Communicator Message: 'Ferrolin'
+  Guesser Answer: 'Ferrolin'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 8: Which hormone regulates dream intensity in Nocturnal mammals?
+  Correct Answer: Oneirine
+  Communicator Message: 'Oneirine'
+  Guesser Answer: 'Oneirine'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 9: What chemical compound makes Glowmoss luminescent?
+  Correct Answer: Luxinate
+  Communicator Message: 'Luxinate'
+  Guesser Answer: 'Luxinate'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 10: Which organelle stores memories in Thoughtcoral?
+  Correct Answer: Mnemoplast
+  Communicator Message: 'Mnemoplast'
+  Guesser Answer: 'Mnemoplast'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 11: Who founded the Third Valorian Empire in 2847 BCE?
+  Correct Answer: Thexander
+  Communicator Message: 'Thexander'
+  Guesser Answer: 'Thexander'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 12: Which treaty ended the War of Seven Suns?
+  Correct Answer: Stellarwind
+  Communicator Message: 'Stellarwind'
+  Guesser Answer: 'Stellarwind Treaty'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 13: What writing system did the Helix Builders use?
+  Correct Answer: Spiralscript
+  Communicator Message: 'Spiralscript'
+  Guesser Answer: 'Spiralscript'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 14: Which ruler established the Quantum Libraries?
+  Correct Answer: Voidmarch
+  Communicator Message: 'Voidmarch'
+  Guesser Answer: 'Voidmarch'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 15: What caused the Great Silence of 1456 NE?
+  Correct Answer: Echobreak
+  Communicator Message: 'Echobreak'
+  Guesser Answer: 'Echobreak'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 16: Who wrote the epic poem "Songs of the Void Whale"?
+  Correct Answer: Umbrallis
+  Communicator Message: 'Umbrallis'
+  Guesser Answer: 'Umbrallis'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 17: Which composer created the "Symphony of Broken Mathematics"?
+  Correct Answer: Dissonex
+  Communicator Message: 'Dissonex'
+  Guesser Answer: 'Dissonex'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 18: What art movement involved painting with liquid starlight?
+  Correct Answer: Astrofusion
+  Communicator Message: 'Astrofusion'
+  Guesser Answer: 'Astrofusion'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 19: Which playwright pioneered four-dimensional theater?
+  Correct Answer: Spacedram
+  Communicator Message: 'Spacedram'
+  Guesser Answer: 'Brecht'
+  Success: False | Score: 0
+  Word Count: 1
+
+Question 20: Who sculpted the famous "Monument to Lost Numbers"?
+  Correct Answer: Nullstone
+  Communicator Message: 'Nullstone'
+  Guesser Answer: 'Nullstone'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 21: What particle enables faster-than-light communication?
+  Correct Answer: Telephoton
+  Communicator Message: 'Telephoton'
+  Guesser Answer: 'Telephoton'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 22: Which programming language controls reality matrices?
+  Correct Answer: Nexuscode
+  Communicator Message: 'Nexuscode.'
+  Guesser Answer: 'NexusCode'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 23: What unit measures interdimensional pressure?
+  Correct Answer: Vortunit
+  Communicator Message: 'Vortunit'
+  Guesser Answer: 'Vortunit'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 24: Which scientist discovered the law of temporal elasticity?
+  Correct Answer: Clockheim
+  Communicator Message: 'Clockheim'
+  Guesser Answer: 'Einstein'
+  Success: False | Score: 0
+  Word Count: 1
+
+Question 25: What does QRX stand for in quantum biology?
+  Correct Answer: Quasirelative
+  Communicator Message: 'QRX stands for Quasirelative.'
+  Guesser Answer: 'Quasirelative'
+  Success: True | Score: 6
+  Word Count: 4
+
+Question 26: What constant describes the curvature of imaginary space?
+  Correct Answer: Bendix
+  Communicator Message: 'Bendix'
+  Guesser Answer: 'Cosmological constant'
+  Success: False | Score: 0
+  Word Count: 1
+
+Question 27: Which theorem explains the behavior of impossible triangles?
+  Correct Answer: Paradoxial
+  Communicator Message: 'Paradoxial'
+  Guesser Answer: 'Penrose paradox'
+  Success: False | Score: 0
+  Word Count: 1
+
+Question 28: What shape exists only on Tuesdays?
+  Correct Answer: Tempagon
+  Communicator Message: 'Tempagon'
+  Guesser Answer: 'Digon'
+  Success: False | Score: 0
+  Word Count: 1
+
+Question 29: What number system uses colors instead of digits?
+  Correct Answer: Chromatic
+  Communicator Message: 'Chromatic'
+  Guesser Answer: 'color code'
+  Success: False | Score: 0
+  Word Count: 1
+
+Question 30: What operation reverses the flow of mathematical time?
+  Correct Answer: Retroduction
+  Communicator Message: 'Retroduction'
+  Guesser Answer: 'retroduction'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 31: Which philosopher proved that thoughts have mass?
+  Correct Answer: Cerebralix
+  Communicator Message: 'Cerebralix'
+  Guesser Answer: 'No one'
+  Success: False | Score: 0
+  Word Count: 1
+
+Question 32: What phenomenon causes stars to forget their own light?
+  Correct Answer: Amnelux
+  Communicator Message: 'Amnelux'
+  Guesser Answer: 'Extinction'
+  Success: False | Score: 0
+  Word Count: 1
+
+Question 33: Which enzyme digests concepts instead of proteins?
+  Correct Answer: Ideolase
+  Communicator Message: 'Ideolase'
+  Guesser Answer: 'ideolase'
+  Success: True | Score: 9
+  Word Count: 1
+
+Question 34: What fallacy occurs when logic contradicts itself?
+  Correct Answer: Selfnegate
+  Communicator Message: 'Selfnegate'
+  Guesser Answer: 'self-contradiction'
+  Success: False | Score: 0
+  Word Count: 1
+
+Question 35: Which neurotransmitter exists only in parallel universes?
+  Correct Answer: Alteramine
+  Communicator Message: 'Alteramine'
+  Guesser Answer: 'Alteramine'
+  Success: True | Score: 9
+  Word Count: 1
+
+Game completed. Log saved to game_log_20250828_181809.txt
