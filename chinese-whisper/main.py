@@ -21,7 +21,9 @@ def main():
         return
     
     print("Running test with gpt-5-nano on entire dataset...")
-    results = game.run_game()
+    
+    # Run game across entire dataset with detailed scoring (no debug output for full run)
+    results = game.run_game(debug_print=False, show_detailed_scores=True)
     
     game.print_summary()
     game.save_traces()

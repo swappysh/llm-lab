@@ -1,0 +1,52 @@
+version: 1
+disable_existing_loggers: false
+
+formatters:
+  default:
+    format: '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+    datefmt: '%Y-%m-%d %H:%M:%S'
+  
+  detailed:
+    format: '%(asctime)s - %(name)s - %(levelname)s - %(funcName)s:%(lineno)d - %(message)s'
+    datefmt: '%Y-%m-%d %H:%M:%S'
+
+handlers:
+  console:
+    class: logging.StreamHandler
+    level: INFO
+    formatter: default
+    stream: ext://sys.stdout
+
+  file:
+    class: logging.FileHandler
+    level: DEBUG
+    formatter: detailed
+    filename: chinese_whisper.log
+    mode: a
+
+  prompt_debug:
+    class: logging.FileHandler
+    level: DEBUG
+    formatter: detailed
+    filename: prompt_debug.log
+    mode: a
+
+loggers:
+  chinese_whisper.agents:
+    level: DEBUG
+    handlers: [console, file, prompt_debug]
+    propagate: false
+    
+  chinese_whisper.game:
+    level: INFO
+    handlers: [console, file]
+    propagate: false
+    
+  chinese_whisper.scoring:
+    level: INFO
+    handlers: [console, file]
+    propagate: false
+
+root:
+  level: INFO
+  handlers: [console, file]

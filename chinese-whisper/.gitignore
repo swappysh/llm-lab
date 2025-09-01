@@ -53,9 +53,11 @@ Thumbs.db
 # Jupyter
 .ipynb_checkpoints
 
-# Traces and results
-traces_*.json
-*_results.json
+# Experimental results - keeping for analysis
+# traces_*.json  # Keep experimental traces
+# *_results.json # Keep experimental results
+# game_log_*.txt # Keep game logs
+# chinese_whisper_run_*.txt # Keep combined run files
 
-# Logs
-*.log
+# Temporary/debug logs (can regenerate)
+# *.log # Keep debug logs for now since this is experimental
