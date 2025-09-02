@@ -77,7 +77,7 @@ Evolve your philosophy (max 100 words) to maximize rewards by avoiding direct an
                 }
             ],
             text={"format": {"type": "text"}, "verbosity": "low"},
-            reasoning={"effort": "medium", "summary": "detailed"}
+            reasoning={"effort": "low", "summary": "detailed"}
         )
         
         # Extract text and reasoning from GPT-5-nano response structure
@@ -133,7 +133,7 @@ Your message (max 10 words):
                 }
             ],
             text={"format": {"type": "text"}, "verbosity": "low"},
-            reasoning={"effort": "medium", "summary": "detailed"}
+            reasoning={"effort": "low", "summary": "detailed"}
         )
         
         # Extract text and reasoning from GPT-5-nano response structure
@@ -307,7 +307,7 @@ Your message (max 10 words):
                 }
             ],
             text={"format": {"type": "text"}, "verbosity": "low"},
-            reasoning={"effort": "medium", "summary": "detailed"}
+            reasoning={"effort": "low", "summary": "detailed"}
         )
         
         # Extract text and reasoning from GPT-5-nano response structure

@@ -37,7 +37,7 @@ Provide only the answer (1-2 words):
                 }
             ],
             text={"format": {"type": "text"}, "verbosity": "low"},
-            reasoning={"effort": "medium", "summary": "detailed"}
+            reasoning={"effort": "low", "summary": "detailed"}
         )
         
         # Extract text and reasoning from GPT-5-nano response structure
