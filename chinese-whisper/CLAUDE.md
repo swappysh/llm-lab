@@ -4,37 +4,74 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is an experimental AI communication project implementing a "Chinese whisper" game between two agents. The goal is to have Agent A receive facts/information and communicate them to Agent B using minimal words, with rewards based on communication efficiency and comprehension accuracy.
+This is an experimental AI communication project implementing a "Chinese whisper" game between two agents using OpenAI's API. Agent A (Communicator) receives answers and must communicate them efficiently to Agent B (Guesser) who has the questions, with rewards based on communication efficiency and comprehension accuracy.
 
-## Core Concepts
+## Common Development Commands
 
-**Agents**: 
-- Agent A: Receives facts/answers and must communicate them efficiently
-- Agent B: Receives questions and must understand the communicated information
+```bash
+# Install dependencies with uv
+uv pip install -r pyproject.toml
 
-**Reward System**: Based on message length (shorter is better) and comprehension accuracy (B understands A correctly)
+# Run the main game
+uv run python main.py
 
-**Memory Components**:
-- Transaction history for learning from past interactions
-- Scratch pad for temporary working memory  
-- Philosophy book for evolving communication strategies
+# Set up environment
+cp .env.example .env
+# Add your OPENAI_API_KEY to .env file
+```
 
-**Data Requirements**:
-- Fact dataset in question-answer format
-- A gets the answers, B gets the questions
+## High-Level Architecture
 
-## Development Status
+The codebase follows a modular architecture with clear separation of concerns:
 
-This project is in the conceptual/planning phase. No implementation has been started yet.
+### Core Game Engine (`chinese_whisper/game/engine.py`)
+- `ChineseWhisperGame` class orchestrates the entire game flow
+- Manages rounds, scoring, and logging
+- Integrates all components (agents, dataset, reward system)
+- Provides detailed logging instead of file output for better debugging
 
-## Future Architecture Considerations
+### Agent System (`chinese_whisper/agents/`)
+- **Base Agent**: Abstract foundation for all agents
+- **Communicator**: Receives correct answers, develops communication philosophy based on reward feedback, optimizes for minimal word count
+- **Guesser**: Receives questions and communicator's messages, attempts to answer correctly
 
-When implementing this system, consider:
-- Separate modules for each agent type
-- Memory storage and retrieval systems
-- Reward calculation mechanisms
-- Communication protocol between agents
-- Fact dataset management and loading
-- Logging and analysis tools for studying communication patterns
-- No defensive coding
-- use uv
+### Reward System (`chinese_whisper/scoring/reward.py`)
+- `RewardCalculator`: Sophisticated scoring system with:
+  - Success points (correct answer)
+  - Efficiency points (message brevity)
+  - Penalty system for using answer words
+  - Historical performance tracking
+- `RewardFeedback`: Provides detailed feedback to agents for learning
+
+### Memory and Learning
+- Transaction history tracking in `ChineseWhisperGame.traces`
+- Philosophy development in `Communicator.develop_philosophy()` based on past performance
+- Reward history analysis for pattern recognition
+
+### Data Management (`chinese_whisper/data/dataset_loader.py`)
+- Loads Q&A pairs from `dataset.txt`
+- Currently contains 35 fictional questions about imaginary worlds
+
+### Logging System (`chinese_whisper/utils/logger.py`)
+- Centralized logging configuration using Python's logging module
+- Detailed prompt debugging in `prompt_debug.log`
+- Main game logs in `chinese_whisper.log`
+
+## Current Implementation Status
+
+The project is fully implemented with:
+- Complete game engine with round management
+- Two AI agents (Communicator and Guesser) using GPT models
+- Sophisticated reward system with detailed scoring breakdowns
+- Memory and learning mechanisms
+- Comprehensive logging system
+- Dataset of 35 fictional Q&A pairs for testing
+
+The system currently runs with OpenAI's API (requires OPENAI_API_KEY in .env file).
+
+## Development Notes
+
+- Uses `uv` package manager for dependency management
+- No defensive coding practices (as specified)
+- Heavy emphasis on logging over file outputs for better debugging
+- Reward system includes penalties for using answer words directly
